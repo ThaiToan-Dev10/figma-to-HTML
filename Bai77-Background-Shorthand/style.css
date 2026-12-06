@@ -1,0 +1,53 @@
+.box{
+    
+    width: 200px;
+    height: 200px;
+    border: 50px dotted red;
+    padding: 50px;
+
+    background-color: cyan;
+    background-image: url(./hinh-anh-cho-pomsky-dep-45.jpg);
+    /* Vị trí bắt đầu đặt ảnh: background-position*/
+    /* background-position: top right;
+    background-position: top left;
+    background-position: bottom left;
+    background-position: bottom right;
+    background-position: left;
+    background-position: right;
+    background-position: top;
+    background-position: bottom;
+    background-position: center; */
+
+    /* Đơn vị %:  */
+    /* background-position: 0 100%; */
+    /* Đơn vị tuyệt đối */
+    /* background-position: 0 100px; */
+
+    /* background-size: mặc định hiển thị ảnh theo kích thước thật, tỷ lệ 1:1 */
+    /* background-size: contain; */
+    /* background-size: cover; */
+
+    /* background-repeat default */
+    /* background-repeat: no-repeat; */
+
+    /* background-origin: Xác định góc bức ảnh đặt ở vị trí nào */
+    /* background-origin: padding-box; */
+    /* background-origin: border-box; */
+    /* background-origin: content-box; */
+
+    /* background-clip */
+    /* Ảnh đổ từ border hất vào trong mặc định */
+    /* background-clip: border-box;
+    /* ảnh đổ từ padding hất vào trong */
+    /* background-clip: padding-box; */
+    /* ảnh đổ phần content */
+    /* background-clip: content-box; */
+
+    background: red;
+    background: red url(./hinh-anh-cho-pomsky-dep-45.jpg) left;
+    background: red url(./hinh-anh-cho-pomsky-dep-45.jpg) left / contain;
+    background: red url(./hinh-anh-cho-pomsky-dep-45.jpg) left / cover no-repeat padding-box;
+    background: red url(./hinh-anh-cho-pomsky-dep-45.jpg) left / cover no-repeat padding-box border-box;
+    background: red url(./hinh-anh-cho-pomsky-dep-45.jpg) left / cover no-repeat padding-box border-box fixed;
+} 
+

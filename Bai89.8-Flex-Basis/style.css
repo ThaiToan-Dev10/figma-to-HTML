@@ -1,0 +1,14 @@
+.container{
+    height: 150px;
+    display: flex;
+    background-color: cyan;
+    flex-direction: column;
+    
+}
+.box{
+    width: 30%;
+    /* ăn theo hướng của trục main */
+    /* flex-basis: 30%;  */
+    background-color: blue;
+    border: 1px solid black;
+}

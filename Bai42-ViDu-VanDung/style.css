@@ -1,0 +1,22 @@
+.box{
+    width: 100px;
+    height: 100px;
+    padding: 20px;
+    background-color: aquamarine;
+
+}
+
+.box1{
+    border: 10px solid blue;
+
+}
+
+.box2{
+    border: 20px solid rgb(13, 136, 48);
+    margin-left: 160px;
+}
+
+.box3{
+    border: 30px solid blue;
+    margin-left: 340px;
+}

@@ -1,0 +1,16 @@
+h1{
+    color:#1050ff;
+    /* color: rgb(132,32,150); */
+
+}
+
+.box{
+    width: 200px;
+    height: 200px;
+    color: magenta;
+    background-color: magenta;
+    outline: 5px solid magenta;
+    outline-offset: 5px;
+    margin: 20px;
+}
+

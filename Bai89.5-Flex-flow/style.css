@@ -1,0 +1,14 @@
+.box{
+    background-color: blue;
+    width: 30%;
+    border: 1px solid black;
+}
+
+.container{
+    display: flex;
+    background-color: cyan;
+    /* flex-wrap: wrap; */
+    /* flex-direction: row-reverse; */
+    /* Viết tắt của 2 thành phần (flex-wrap) và (flex-direction)*/
+    flex-flow: wrap row-reverse;
+}

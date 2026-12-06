@@ -1,0 +1,27 @@
+/* .di_chuot:hover{
+    color: rgb(163, 46, 46);
+    font-size: 30px;
+} */
+
+.di_chuot:active{
+    color: rgb(163, 46, 46);
+    font-size: 30px;
+}
+
+.click_me:link{
+    color: chocolate;
+}
+
+.click_me:visited{
+    color: red;
+}
+
+.div_elm:empty{
+    width: 200px;
+    height: 200px;
+    background-color: blue;
+}
+
+h2:target{
+    color: blue;
+}

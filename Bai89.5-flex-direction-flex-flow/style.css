@@ -1,0 +1,22 @@
+.box{
+    background-color: blue;
+    border: 1px solid black;
+
+}
+
+.container{
+    height: 200px;
+    display: flex;
+    background-color: cyan;
+    /* flex-direction: row; */
+    /* flex-direction: row-reverse; */
+    /* flex-direction: column; */
+    /* justify-content: flex-start; */
+    /* align-items: center; */
+    /* flex-direction: column; */
+    flex-direction: column-reverse;
+    justify-content: flex-end;
+    /* align-items: stretch; */
+    /* align-items: flex-start; */
+    /* align-items: flex-end; */
+}

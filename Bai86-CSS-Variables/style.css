@@ -1,0 +1,68 @@
+/* Khai báo cho thẻ gốc */
+:root{
+    --box-height:150px;
+    --box-color: violet;
+}
+
+.box1{
+    height: var(--box-height);
+    background-color: var(--box-color);
+    margin-bottom: 10px;
+}
+
+.box2{
+    height: var(--box-height);
+    background-color: var(--box-color);
+    margin-bottom: 10px;
+    font-size: 30px;
+}
+
+.box3{
+    height: var(--box-height);
+    background-color: var(--box-color);
+    margin-bottom: 10px;
+}
+
+.box3{
+    height: 200px;
+
+}
+
+.detail{
+    --p_font_size: 30px;
+    /* font-size: var(--p_font_size); */
+}
+
+.detail span{
+    font-size: var(--p_font_size);
+}
+
+/* Giá trị backup của  biến */
+.content{
+    --background-box: red;
+
+}
+
+.box4{
+    height: 100px;
+    /* Giá trị biến thứ 2 có thể là biến giá trị dự phòng */
+    background-color: var(--background-box,aqua) ;
+}
+
+/* .box1{
+    height: 110px;
+    background-color: #0f0;
+    margin-bottom: 10px;
+}
+
+.box2{
+    height: 110px;
+    background-color: #0f0;
+    margin-bottom: 10px;
+}
+
+.box3{
+    height: 110px;
+    background-color: #0f0;
+    margin-bottom: 10px;
+} */

@@ -1,0 +1,14 @@
+*{
+    font-size: 1.5rem;
+}
+
+.container{
+    display: inline-flex;
+    background-color: cyan;
+    gap: 40px;
+    
+}
+
+.box{
+    background-color: blue;
+}
