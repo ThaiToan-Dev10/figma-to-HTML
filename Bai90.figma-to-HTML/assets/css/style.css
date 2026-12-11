@@ -55,6 +55,7 @@ a{
 }
 
 .header.fixed {
+    z-index: 1;
     position: sticky;
     top: -28px;
 }
@@ -196,7 +197,7 @@ background-color: #EBEAFF;
 .hero .content-block{
     width: 52%;
     padding-top: 64px;
-
+    padding-left: 130px;
 }
 
 .hero .heading{
@@ -256,4 +257,25 @@ background-color: #EBEAFF;
     font-size: 1.8rem;
     font-weight: 600;
     line-height: 1.67;
+}
+
+.hero .desc-recent{
+    margin-top: 48px;
+}
+
+.hero .start{
+    margin-top: 8px;
+}
+
+.hero .start strong{
+    margin-right: 15px;
+    color: #171100;
+    font-family: var(--font-heading);
+    font-size: 4.4rem;
+    font-weight: 700;
+    line-height: 1.23;
+}
+
+.hero .start strong:nth-child(2){
+    margin-left: 20px;
 }
