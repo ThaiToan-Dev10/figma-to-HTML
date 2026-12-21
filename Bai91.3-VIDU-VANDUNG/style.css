@@ -1,0 +1,56 @@
+/* Beauty CSS */
+.box1{
+    background: yellow;
+    grid-row-start: 1;
+    grid-row-end: 3;
+    grid-column-start: 1;
+    grid-column-end: 3;
+}
+
+.box2{
+    background: rgb(107, 107, 38);
+    grid-column-start: 3;
+    grid-column-end: 6;
+}
+
+.box3{
+    background: rgb(25, 0, 255);
+    grid-row-start: 2;
+    grid-row-end: 4;
+    grid-column-start: 3;
+    grid-column-end: 5;
+}
+
+.box4{
+    background: rgb(39, 114, 72);
+    
+}
+
+.box5{
+    background: rgb(128, 62, 106);
+    grid-column-start: 1;
+    grid-column-end: 3;
+}
+
+.box6{
+    background: rgb(173, 160, 100);
+}
+
+.box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+}
+
+.container{
+    background: #ccc;
+    display: inline-grid;
+    gap: 15px;
+    grid-template-columns: repeat(5, 100px);
+    grid-template-rows: repeat(3, 50px);
+}
+
+/* có thể viết tắt */
+/* grid-row: 1/ -1 */
+/* grid-area: ; */
